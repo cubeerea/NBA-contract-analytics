@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:26:08.701994+00:00",
+  "generated_at": "2026-12-03T13:04:17.735750+00:00",
   "stats_season": "2025-26",
   "salary_season": "2026-27",
   "salary_cap": 164961000,
@@ -10,30 +10,30 @@
   "default_dollars_per_win": "replacement",
   "regression": {
     "naive": {
-      "slope": 0.00204585049185664,
-      "intercept": 0.01918035248086596,
-      "r2": 0.24974634373015026,
+      "slope": 0.0020515066011978582,
+      "intercept": 0.01865930100753864,
+      "r2": 0.25025534490712986,
       "n": 189
     },
     "replacement": {
-      "slope": 0.00204585049185664,
-      "intercept": 0.01918035248086596,
-      "r2": 0.24974634373015026,
+      "slope": 0.0020515066011978582,
+      "intercept": 0.01865930100753864,
+      "r2": 0.25025534490712986,
       "n": 189
     }
   },
   "model_line": {
     "naive": {
-      "slope": 0.002345135471158696,
-      "intercept": -0.055914399358714346,
-      "r2": 0.7941247588212652,
-      "n": 334
+      "slope": 0.0023465263515040254,
+      "intercept": -0.05621540507827353,
+      "r2": 0.7954440287297713,
+      "n": 335
     },
     "replacement": {
-      "slope": 0.002931419338948369,
-      "intercept": -0.06989299919839291,
-      "r2": 0.7941247588212651,
-      "n": 334
+      "slope": 0.0029331579393800326,
+      "intercept": -0.07026925634784192,
+      "r2": 0.7954440287297712,
+      "n": 335
     }
   },
   "regression_denominator_dependent": false,
@@ -47,10 +47,10 @@
   },
   "composite_fit": {
     "ts_fit": {
-      "slope": -0.00037316517866700985,
-      "intercept": 0.5916784357469018,
-      "r2": 0.0017834164765487825,
-      "n": 334
+      "slope": -0.00042415041305272433,
+      "intercept": 0.5925293012158466,
+      "r2": 0.0023208502214998594,
+      "n": 335
     },
     "weights_requested": {
       "war_blended": 0.4,
@@ -68,25 +68,25 @@
     },
     "dropped_components": [],
     "availability_formula": "min(minutes, games * 36) / (82 * 36), clipped to [0, 1]",
-    "scored_players": 334
+    "scored_players": 335
   },
   "war_constants": {
     "vorp_to_wins": 2.7,
     "league_pace": 99.0,
     "points_per_win": 32.0,
-    "replacement_ws48": 0.029587408490811255,
+    "replacement_ws48": 0.02967542791192148,
     "replacement_dpm": -2.32794087440409,
-    "n_players": 334,
-    "n_with_vorp": 334,
-    "n_with_ws": 334,
+    "n_players": 335,
+    "n_with_vorp": 335,
+    "n_with_ws": 335,
     "n_with_darko": 334,
-    "league_total_war_vorp": 844.8299999999999,
-    "league_total_war_ws": 844.8299999999999,
+    "league_total_war_vorp": 842.94,
+    "league_total_war_ws": 842.9400000000003,
     "league_total_war_darko": 844.8299999999999,
-    "anchor_total_on_ws_support": 844.8299999999999,
+    "anchor_total_on_ws_support": 842.94,
     "anchor_total_on_darko_support": 844.8299999999999
   },
   "min_minutes": 500,
-  "player_count": 334,
+  "player_count": 335,
   "excluded_count": 49
 }
