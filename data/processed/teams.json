@@ -72,6 +72,18 @@
     "player_count": 12
   },
   {
+    "team": "PHO",
+    "total_salary": 190926980.0,
+    "roster_count": 20,
+    "cap_space": -25965980.0,
+    "apron_status": "over_cap",
+    "rotation_salary": 144084388.0,
+    "total_war": 31.65892001922879,
+    "total_surplus_naive": -15235815.190012379,
+    "total_surplus_replacement": 16636879.512484549,
+    "player_count": 11
+  },
+  {
     "team": "TOR",
     "total_salary": 201188888.0,
     "roster_count": 17,
@@ -168,18 +180,6 @@
     "player_count": 12
   },
   {
-    "team": "PHO",
-    "total_salary": 194393075.0,
-    "roster_count": 20,
-    "cap_space": -29432075.0,
-    "apron_status": "over_cap",
-    "rotation_salary": 180335554.0,
-    "total_war": 32.18596297834603,
-    "total_surplus_naive": -49366455.980769955,
-    "total_surplus_replacement": -16963629.975962423,
-    "player_count": 12
-  },
-  {
     "team": "MIN",
     "total_salary": 215327417.0,
     "roster_count": 19,
@@ -264,18 +264,6 @@
     "player_count": 13
   },
   {
-    "team": "NOP",
-    "total_salary": 196558353.0,
-    "roster_count": 19,
-    "cap_space": -31597353.0,
-    "apron_status": "over_cap",
-    "rotation_salary": 156510805.0,
-    "total_war": 19.484348761096467,
-    "total_surplus_naive": -74237525.39849894,
-    "total_surplus_replacement": -54348102.49812367,
-    "player_count": 12
-  },
-  {
     "team": "LAC",
     "total_salary": 186797316.0,
     "roster_count": 20,
@@ -346,6 +334,18 @@
     "total_surplus_naive": -82719493.09567232,
     "total_surplus_replacement": -73337233.12664409,
     "player_count": 12
+  },
+  {
+    "team": "NOP",
+    "total_salary": 200024448.0,
+    "roster_count": 19,
+    "cap_space": -35063448.0,
+    "apron_status": "over_cap",
+    "rotation_salary": 192761971.0,
+    "total_war": 20.01139172021371,
+    "total_surplus_naive": -108368166.18925652,
+    "total_surplus_replacement": -87948611.98657064,
+    "player_count": 13
   },
   {
     "team": "SAC",
