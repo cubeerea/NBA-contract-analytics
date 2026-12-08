@@ -110,7 +110,7 @@
   {
     "team": "LAL",
     "total_salary": 197131679.0,
-    "roster_count": 19,
+    "roster_count": 20,
     "cap_space": -32170679.0,
     "apron_status": "over_cap",
     "rotation_salary": 154237731.0,
@@ -121,9 +121,9 @@
   },
   {
     "team": "MEM",
-    "total_salary": 130095647.0,
-    "roster_count": 22,
-    "cap_space": 34865353.0,
+    "total_salary": 129970066.0,
+    "roster_count": 21,
+    "cap_space": 34990934.0,
     "apron_status": "under_cap",
     "rotation_salary": 86225974.0,
     "total_war": 15.437405153989614,
