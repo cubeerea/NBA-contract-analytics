@@ -84,6 +84,18 @@
     "player_count": 11
   },
   {
+    "team": "DEN",
+    "total_salary": 208176798.0,
+    "roster_count": 18,
+    "cap_space": -43215798.0,
+    "apron_status": "over_tax",
+    "rotation_salary": 202089152.0,
+    "total_war": 43.0408529960024,
+    "total_surplus_naive": -28440640.946302347,
+    "total_surplus_replacement": 14511493.462119898,
+    "player_count": 12
+  },
+  {
     "team": "TOR",
     "total_salary": 201188888.0,
     "roster_count": 17,
@@ -141,18 +153,6 @@
     "total_war": 38.131300851911924,
     "total_surplus_naive": -47341393.98653065,
     "total_surplus_replacement": -9125966.23316327,
-    "player_count": 11
-  },
-  {
-    "team": "DEN",
-    "total_salary": 219140512.0,
-    "roster_count": 17,
-    "cap_space": -54179512.0,
-    "apron_status": "first_apron",
-    "rotation_salary": 213052866.0,
-    "total_war": 39.64531131498528,
-    "total_surplus_naive": -51314269.514235914,
-    "total_surplus_replacement": -11679062.247797066,
     "player_count": 11
   },
   {
@@ -264,18 +264,6 @@
     "player_count": 13
   },
   {
-    "team": "LAC",
-    "total_salary": 186797316.0,
-    "roster_count": 20,
-    "cap_space": -21836316.0,
-    "apron_status": "over_cap",
-    "rotation_salary": 149450330.0,
-    "total_war": 18.140662706585235,
-    "total_surplus_naive": -74775177.72575356,
-    "total_surplus_replacement": -56747095.050705105,
-    "player_count": 11
-  },
-  {
     "team": "MIA",
     "total_salary": 206935956.0,
     "roster_count": 18,
@@ -334,6 +322,18 @@
     "total_surplus_naive": -82719493.09567232,
     "total_surplus_replacement": -73337233.12664409,
     "player_count": 12
+  },
+  {
+    "team": "LAC",
+    "total_salary": 197761030.0,
+    "roster_count": 19,
+    "cap_space": -32800030.0,
+    "apron_status": "over_cap",
+    "rotation_salary": 160414044.0,
+    "total_war": 14.745121025568114,
+    "total_surplus_naive": -97648806.29368713,
+    "total_surplus_replacement": -82937650.76062207,
+    "player_count": 10
   },
   {
     "team": "NOP",
