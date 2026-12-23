@@ -98,7 +98,7 @@
   {
     "team": "TOR",
     "total_salary": 201188888.0,
-    "roster_count": 17,
+    "roster_count": 18,
     "cap_space": -36227888.0,
     "apron_status": "over_tax",
     "rotation_salary": 191174084.0,
@@ -277,9 +277,9 @@
   },
   {
     "team": "IND",
-    "total_salary": 203715395.0,
-    "roster_count": 17,
-    "cap_space": -38754395.0,
+    "total_salary": 205320188.0,
+    "roster_count": 18,
+    "cap_space": -40359188.0,
     "apron_status": "over_tax",
     "rotation_salary": 137341350.0,
     "total_war": 14.017419202618553,
@@ -326,7 +326,7 @@
   {
     "team": "LAC",
     "total_salary": 197761030.0,
-    "roster_count": 19,
+    "roster_count": 18,
     "cap_space": -32800030.0,
     "apron_status": "over_cap",
     "rotation_salary": 160414044.0,
