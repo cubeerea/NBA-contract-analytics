@@ -193,22 +193,34 @@
   },
   {
     "team": "POR",
-    "total_salary": 192061727.0,
-    "roster_count": 18,
-    "cap_space": -27100727.0,
+    "total_salary": 193582057.0,
+    "roster_count": 19,
+    "cap_space": -28621057.0,
     "apron_status": "over_cap",
-    "rotation_salary": 171301954.0,
-    "total_war": 28.246054851018233,
-    "total_surplus_naive": -57278849.33033869,
-    "total_surplus_replacement": -29112521.66292334,
-    "player_count": 11
+    "rotation_salary": 172822284.0,
+    "total_war": 26.89567544188259,
+    "total_surplus_naive": -57441385.33033869,
+    "total_surplus_replacement": -29275057.66292334,
+    "player_count": 12
+  },
+  {
+    "team": "MIL",
+    "total_salary": 148251563.0,
+    "roster_count": 18,
+    "cap_space": 16709437.0,
+    "apron_status": "under_cap",
+    "rotation_salary": 134307773.0,
+    "total_war": 17.326126344735552,
+    "total_surplus_naive": -57922861.05504194,
+    "total_surplus_replacement": -39708816.519269444,
+    "player_count": 12
   },
   {
     "team": "CHI",
-    "total_salary": 166064314.0,
+    "total_salary": 164518465.0,
     "roster_count": 18,
-    "cap_space": -1103314.0,
-    "apron_status": "over_cap",
+    "cap_space": 442535.0,
+    "apron_status": "under_cap",
     "rotation_salary": 134671213.0,
     "total_war": 16.71643711121957,
     "total_surplus_naive": -59851005.11455619,
@@ -252,18 +264,6 @@
     "player_count": 12
   },
   {
-    "team": "MIL",
-    "total_salary": 163451563.0,
-    "roster_count": 19,
-    "cap_space": 1509437.0,
-    "apron_status": "under_cap",
-    "rotation_salary": 149507773.0,
-    "total_war": 15.975746935599915,
-    "total_surplus_naive": -71765067.05504192,
-    "total_surplus_replacement": -53551022.51926945,
-    "player_count": 13
-  },
-  {
     "team": "MIA",
     "total_salary": 206935956.0,
     "roster_count": 18,
@@ -302,7 +302,7 @@
   {
     "team": "UTA",
     "total_salary": 184038732.0,
-    "roster_count": 20,
+    "roster_count": 21,
     "cap_space": -19077732.0,
     "apron_status": "over_cap",
     "rotation_salary": 165107592.0,
