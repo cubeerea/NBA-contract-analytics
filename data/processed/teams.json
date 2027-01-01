@@ -6,9 +6,9 @@
     "cap_space": -31169556.0,
     "apron_status": "over_cap",
     "rotation_salary": 186701455.0,
-    "total_war": 51.662954858005314,
-    "total_surplus_naive": 21833042.19875598,
-    "total_surplus_replacement": 73627217.99844502,
+    "total_war": 51.65390066923594,
+    "total_surplus_naive": 21798111.10624778,
+    "total_surplus_replacement": 73583554.13280976,
     "player_count": 11
   },
   {
@@ -18,9 +18,9 @@
     "cap_space": -33761406.0,
     "apron_status": "over_cap",
     "rotation_salary": 134126968.0,
-    "total_war": 39.807504637596374,
-    "total_surplus_naive": 26036099.622500855,
-    "total_surplus_replacement": 66076866.5281261,
+    "total_war": 39.79968337319496,
+    "total_surplus_naive": 26004631.24208813,
+    "total_surplus_replacement": 66037531.05261019,
     "player_count": 11
   },
   {
@@ -30,9 +30,9 @@
     "cap_space": -28363469.0,
     "apron_status": "over_cap",
     "rotation_salary": 180465321.0,
-    "total_war": 44.56710102385941,
-    "total_surplus_naive": 196421.77310418338,
-    "total_surplus_replacement": 45022408.96638025,
+    "total_war": 44.55843141282754,
+    "total_surplus_naive": 162658.95680798404,
+    "total_surplus_replacement": 44980205.44601,
     "player_count": 12
   },
   {
@@ -42,9 +42,9 @@
     "cap_space": -35451291.0,
     "apron_status": "over_cap",
     "rotation_salary": 166706265.0,
-    "total_war": 41.36196233002306,
-    "total_surplus_naive": -288931.63602599874,
-    "total_surplus_replacement": 41315401.70496753,
+    "total_war": 41.3537624044647,
+    "total_surplus_naive": -321923.53651458863,
+    "total_surplus_replacement": 41274161.82935678,
     "player_count": 9
   },
   {
@@ -54,9 +54,9 @@
     "cap_space": -53101392.0,
     "apron_status": "first_apron",
     "rotation_salary": 197235912.0,
-    "total_war": 43.98554239715736,
-    "total_surplus_naive": -12312890.27185045,
-    "total_surplus_replacement": 33578416.66018697,
+    "total_war": 43.97824133672515,
+    "total_surplus_naive": -12338819.411602821,
+    "total_surplus_replacement": 33546005.235496514,
     "player_count": 11
   },
   {
@@ -66,9 +66,9 @@
     "cap_space": -3463967.0,
     "apron_status": "over_cap",
     "rotation_salary": 145333026.0,
-    "total_war": 33.19447171422657,
-    "total_surplus_naive": -10937536.803575397,
-    "total_surplus_replacement": 22321886.99553078,
+    "total_war": 33.18552447902916,
+    "total_surplus_naive": -10970427.990597429,
+    "total_surplus_replacement": 22280773.011753235,
     "player_count": 12
   },
   {
@@ -78,22 +78,10 @@
     "cap_space": -25965980.0,
     "apron_status": "over_cap",
     "rotation_salary": 144084388.0,
-    "total_war": 31.65892001922879,
-    "total_surplus_naive": -15235815.190012379,
-    "total_surplus_replacement": 16636879.512484549,
+    "total_war": 31.65087984134602,
+    "total_surplus_naive": -15266931.98886915,
+    "total_surplus_replacement": 16597983.513913589,
     "player_count": 11
-  },
-  {
-    "team": "DEN",
-    "total_salary": 208176798.0,
-    "roster_count": 18,
-    "cap_space": -43215798.0,
-    "apron_status": "over_tax",
-    "rotation_salary": 202089152.0,
-    "total_war": 43.0408529960024,
-    "total_surplus_naive": -28440640.946302347,
-    "total_surplus_replacement": 14511493.462119898,
-    "player_count": 12
   },
   {
     "team": "TOR",
@@ -102,9 +90,9 @@
     "cap_space": -36227888.0,
     "apron_status": "over_tax",
     "rotation_salary": 191174084.0,
-    "total_war": 39.018204095914925,
-    "total_surplus_naive": -33351513.650992952,
-    "total_surplus_replacement": 5764680.436258842,
+    "total_war": 39.01100680320361,
+    "total_surplus_naive": -33379524.812772043,
+    "total_surplus_replacement": 5729666.484034971,
     "player_count": 10
   },
   {
@@ -114,10 +102,22 @@
     "cap_space": -55437177.0,
     "apron_status": "first_apron",
     "rotation_salary": 214965076.0,
-    "total_war": 43.44377516876106,
-    "total_surplus_naive": -38562550.197744936,
-    "total_surplus_replacement": 4859184.252818853,
+    "total_war": 43.43498495050972,
+    "total_surplus_naive": -38594414.10740814,
+    "total_surplus_replacement": 4819354.365739839,
     "player_count": 12
+  },
+  {
+    "team": "DEN",
+    "total_salary": 208176798.0,
+    "roster_count": 18,
+    "cap_space": -43215798.0,
+    "apron_status": "over_tax",
+    "rotation_salary": 199639731.0,
+    "total_war": 40.29557097631192,
+    "total_surplus_naive": -37033325.43403722,
+    "total_surplus_replacement": 3156311.823026249,
+    "player_count": 11
   },
   {
     "team": "LAL",
@@ -126,9 +126,9 @@
     "cap_space": -32170679.0,
     "apron_status": "over_cap",
     "rotation_salary": 154237731.0,
-    "total_war": 28.968451000315458,
-    "total_surplus_naive": -33567013.83731251,
-    "total_surplus_replacement": -3738783.0466406196,
+    "total_war": 28.961628727788412,
+    "total_surplus_naive": -33592818.45859714,
+    "total_surplus_replacement": -3771038.82324641,
     "player_count": 9
   },
   {
@@ -138,9 +138,9 @@
     "cap_space": 34990934.0,
     "apron_status": "under_cap",
     "rotation_salary": 86225974.0,
-    "total_war": 15.437405153989614,
-    "total_surplus_naive": -23798358.59289712,
-    "total_surplus_replacement": -8530903.241121393,
+    "total_war": 15.431071226920977,
+    "total_surplus_naive": -23820508.230922867,
+    "total_surplus_replacement": -8558590.288653579,
     "player_count": 10
   },
   {
@@ -150,9 +150,9 @@
     "cap_space": -42189518.0,
     "apron_status": "over_tax",
     "rotation_salary": 201560899.0,
-    "total_war": 38.131300851911924,
-    "total_surplus_naive": -47341393.98653065,
-    "total_surplus_replacement": -9125966.23316327,
+    "total_war": 38.123766769229285,
+    "total_surplus_naive": -47370708.92991309,
+    "total_surplus_replacement": -9162609.912391344,
     "player_count": 11
   },
   {
@@ -162,9 +162,9 @@
     "cap_space": -41682098.0,
     "apron_status": "over_tax",
     "rotation_salary": 199645978.0,
-    "total_war": 37.05156361368654,
-    "total_surplus_naive": -50155767.13948526,
-    "total_surplus_replacement": -13122662.924356552,
+    "total_war": 37.04275382520714,
+    "total_surplus_naive": -50189220.49076605,
+    "total_surplus_replacement": -13164479.613457533,
     "player_count": 12
   },
   {
@@ -174,9 +174,9 @@
     "cap_space": -28384720.0,
     "apron_status": "over_cap",
     "rotation_salary": 181185917.0,
-    "total_war": 32.77997186170865,
-    "total_surplus_naive": -47327501.96600987,
-    "total_surplus_replacement": -14202346.707512312,
+    "total_war": 32.770703765795325,
+    "total_surplus_naive": -47363656.26934821,
+    "total_surplus_replacement": -14247539.586685224,
     "player_count": 12
   },
   {
@@ -186,9 +186,9 @@
     "cap_space": -50366417.0,
     "apron_status": "first_apron",
     "rotation_salary": 205054033.0,
-    "total_war": 33.65473789298186,
-    "total_surplus_naive": -59740351.25915282,
-    "total_surplus_replacement": -24090827.823941,
+    "total_war": 33.64641417435297,
+    "total_surplus_naive": -59769869.46062231,
+    "total_surplus_replacement": -24127725.57577786,
     "player_count": 11
   },
   {
@@ -198,9 +198,9 @@
     "cap_space": -28621057.0,
     "apron_status": "over_cap",
     "rotation_salary": 172822284.0,
-    "total_war": 26.89567544188259,
-    "total_surplus_naive": -57441385.33033869,
-    "total_surplus_replacement": -29275057.66292334,
+    "total_war": 26.88771445515524,
+    "total_surplus_naive": -57468266.67013845,
+    "total_surplus_replacement": -29308659.337673035,
     "player_count": 12
   },
   {
@@ -210,9 +210,9 @@
     "cap_space": 16709437.0,
     "apron_status": "under_cap",
     "rotation_salary": 134307773.0,
-    "total_war": 17.326126344735552,
-    "total_surplus_naive": -57922861.05504194,
-    "total_surplus_replacement": -39708816.519269444,
+    "total_war": 17.317717973492247,
+    "total_surplus_naive": -57950022.56139411,
+    "total_surplus_replacement": -39744455.35277442,
     "player_count": 12
   },
   {
@@ -222,9 +222,9 @@
     "cap_space": 442535.0,
     "apron_status": "under_cap",
     "rotation_salary": 134671213.0,
-    "total_war": 16.71643711121957,
-    "total_surplus_naive": -59851005.11455619,
-    "total_surplus_replacement": -41824850.143195234,
+    "total_war": 16.709532916807614,
+    "total_surplus_naive": -59872980.792957895,
+    "total_surplus_replacement": -41852319.741197355,
     "player_count": 10
   },
   {
@@ -234,9 +234,9 @@
     "cap_space": -55595840.0,
     "apron_status": "first_apron",
     "rotation_salary": 217972301.0,
-    "total_war": 34.64474706407402,
-    "total_surplus_naive": -77968466.5070634,
-    "total_surplus_replacement": -43306956.38382926,
+    "total_war": 34.63531193853978,
+    "total_surplus_naive": -78005353.27197668,
+    "total_surplus_replacement": -43353064.83997081,
     "player_count": 14
   },
   {
@@ -246,9 +246,9 @@
     "cap_space": -14442417.0,
     "apron_status": "over_cap",
     "rotation_salary": 112328085.0,
-    "total_war": 13.310469939774167,
-    "total_surplus_naive": -58173211.782548904,
-    "total_surplus_replacement": -45119366.724124774,
+    "total_war": 13.304193813146552,
+    "total_surplus_naive": -58194143.70320634,
+    "total_surplus_replacement": -45148971.905406296,
     "player_count": 9
   },
   {
@@ -258,9 +258,9 @@
     "cap_space": 117369.0,
     "apron_status": "under_cap",
     "rotation_salary": 143818818.0,
-    "total_war": 11.076466099632853,
-    "total_surplus_naive": -65930011.86721406,
-    "total_surplus_replacement": -48494501.334017575,
+    "total_war": 11.068678969350149,
+    "total_surplus_naive": -65947830.826178074,
+    "total_surplus_replacement": -48516775.03272258,
     "player_count": 12
   },
   {
@@ -270,9 +270,9 @@
     "cap_space": -41974956.0,
     "apron_status": "over_tax",
     "rotation_salary": 203427276.0,
-    "total_war": 27.787489312869123,
-    "total_surplus_naive": -85861175.2432284,
-    "total_surplus_replacement": -57148547.0540355,
+    "total_war": 27.779123267933024,
+    "total_surplus_naive": -85892072.30361271,
+    "total_surplus_replacement": -57187168.379515864,
     "player_count": 12
   },
   {
@@ -282,9 +282,9 @@
     "cap_space": -40359188.0,
     "apron_status": "over_tax",
     "rotation_salary": 137341350.0,
-    "total_war": 14.017419202618553,
-    "total_surplus_naive": -75929348.59772794,
-    "total_surplus_replacement": -61934142.24715992,
+    "total_war": 14.010653365167784,
+    "total_surplus_naive": -75946826.9620596,
+    "total_surplus_replacement": -61955990.20257449,
     "player_count": 10
   },
   {
@@ -294,9 +294,9 @@
     "cap_space": -54802627.0,
     "apron_status": "first_apron",
     "rotation_salary": 208768545.0,
-    "total_war": 28.792036504229365,
-    "total_surplus_naive": -92925541.73721512,
-    "total_surplus_replacement": -63964790.92151886,
+    "total_war": 28.784530183963284,
+    "total_surplus_naive": -92955742.95910323,
+    "total_surplus_replacement": -64002542.44887902,
     "player_count": 12
   },
   {
@@ -306,9 +306,9 @@
     "cap_space": -19077732.0,
     "apron_status": "over_cap",
     "rotation_salary": 165107592.0,
-    "total_war": 15.490985430591119,
-    "total_surplus_naive": -88139363.3775756,
-    "total_surplus_replacement": -69915651.7219695,
+    "total_war": 15.484018611970232,
+    "total_surplus_naive": -88164915.29961689,
+    "total_surplus_replacement": -69947591.62452108,
     "player_count": 13
   },
   {
@@ -318,9 +318,9 @@
     "cap_space": -26501525.0,
     "apron_status": "over_cap",
     "rotation_salary": 127226225.0,
-    "total_war": 2.862670513637825,
-    "total_surplus_naive": -82719493.09567232,
-    "total_surplus_replacement": -73337233.12664409,
+    "total_war": 2.8551468987515976,
+    "total_surplus_naive": -82733424.5148274,
+    "total_surplus_replacement": -73358007.56806292,
     "player_count": 12
   },
   {
@@ -330,9 +330,9 @@
     "cap_space": -32800030.0,
     "apron_status": "over_cap",
     "rotation_salary": 160414044.0,
-    "total_war": 14.745121025568114,
-    "total_surplus_naive": -97648806.29368713,
-    "total_surplus_replacement": -82937650.76062207,
+    "total_war": 14.739131625537702,
+    "total_surplus_naive": -97667330.246917,
+    "total_surplus_replacement": -82963898.06337106,
     "player_count": 10
   },
   {
@@ -342,9 +342,9 @@
     "cap_space": -30324956.0,
     "apron_status": "over_cap",
     "rotation_salary": 188023479.0,
-    "total_war": 18.946743071069008,
-    "total_surplus_naive": -108539853.63316788,
-    "total_surplus_replacement": -89347844.29145983,
+    "total_war": 18.937900513835658,
+    "total_surplus_naive": -108568763.89153019,
+    "total_surplus_replacement": -89383982.11441272,
     "player_count": 13
   },
   {
@@ -354,9 +354,9 @@
     "cap_space": -26188394.0,
     "apron_status": "over_cap",
     "rotation_salary": 130254202.0,
-    "total_war": 2.7204486977622286,
-    "total_surplus_naive": -111101253.60786872,
-    "total_surplus_replacement": -107670810.5098359,
+    "total_war": 2.7159024882710585,
+    "total_surplus_naive": -111112784.38421199,
+    "total_surplus_replacement": -107685223.98026496,
     "player_count": 8
   }
 ]
